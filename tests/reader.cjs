@@ -31,6 +31,8 @@ test('chapters, links, equations and tables fit from phone to desktop', async ()
   assert.equal(await page.locator('.proof').count(),6);
   assert.equal(await page.locator('.lab').count(),8);
   assert.equal(await page.locator('.plot svg').count(),7);
+  const repo = page.getByRole('link',{name:'GitHub',exact:true});
+  assert.equal(await repo.getAttribute('href'),'https://github.com/ZiqiZhouPhD/Perpetual-Futures');
   const broken = await page.evaluate(()=>{
     const ids = [...document.querySelectorAll('[id]')].map(e=>e.id);
     return [...ids.filter((id,i)=>ids.indexOf(id)!==i),
@@ -41,6 +43,7 @@ test('chapters, links, equations and tables fit from phone to desktop', async ()
   await page.locator('.holdings summary').click();
   for(const width of [320,390,768,820,1024,1440]) {
     await page.setViewportSize({width,height:850});
+    assert.ok(await repo.isVisible(),'Repository link hidden at '+width+' px');
     const overflow = await page.evaluate(async()=>{
       await document.fonts.ready;
       await new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done)));

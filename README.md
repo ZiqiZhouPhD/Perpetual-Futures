@@ -2,6 +2,10 @@
 
 **Ziqi Zhou · Research notes · 2026**
 
+**[Explore the interactive website →](https://ziqizhouphd.github.io/Perpetual-Futures/)**
+
+Follow the derivations, adjust the model parameters, and explore eight interactive examples.
+
 How can a contract that never expires have a 60-day duration?
 
 Start with a futures quote 12 points above spot. If the long pays 0.20 points per day, a frozen basis takes 60 days to cover. Now build a portfolio of ordinary futures that has a mean remaining maturity of 60 days. Under what conditions do those two descriptions represent the same trade?

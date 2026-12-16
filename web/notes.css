@@ -16,7 +16,8 @@ button{padding:0;background:none;border:0;font:inherit;color:inherit;cursor:poin
 .wrap{width:min(1140px,90%);margin:auto}
 .mast,.brand,.lab-head,.key,.totals,.credit{display:flex;align-items:center}
 .mast{min-height:78px;gap:32px;font-size:14px;font-weight:500}
-.mast a{text-decoration:none;color:inherit}
+.mast a{text-decoration:none;color:inherit;white-space:nowrap}
+#print{white-space:nowrap}
 .mast a:hover,.mast button:hover{color:var(--teal);text-decoration:underline}
 .brand{gap:13px;font:600 21px var(--body);letter-spacing:-.6px}
 .brand svg{color:var(--teal)}
@@ -179,8 +180,12 @@ pre{white-space:pre-wrap;font-size:12px}
   .key{gap:4px 13px}
   .figures{width:68px}
 }
-@media(max-width:420px){.mast a[href="#reading"]{display:none}}
+@media(max-width:480px){
+  .mast a[href="#reading"],#print span{display:none}
+  .mast{gap:12px}
+}
 @media(max-width:350px){
+  .brand svg{display:none}
   article .katex-display{padding-inline:4px;font-size:.85em}
   .lab table{font-size:11px}
   .hero .totals strong{font-size:15px}
