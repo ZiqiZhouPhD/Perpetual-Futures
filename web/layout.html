@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ziqi Zhou">
+<meta name="description" content="Interactive research notes on funding duration, exponential weights, rolling futures and settlement.">
+<title>Perpetual Futures: Duration and Exponential Replication · Ziqi Zhou</title>
+<style>@@css@@</style>
+</head>
+<body id="top">
+<a class="skip" href="#duration">Skip to the notes</a>
+<header>
+  <div class="wrap mast">
+    <a href="#top" class="brand">
+      <svg width="36" height="30" viewBox="0 0 36 30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M2 2C9 21 16 27 35 27M10 2C16 15 21 20 35 20M19 2C24 10 28 13 35 13"/>
+      </svg>
+      Ziqi Zhou
+    </a>
+    <span class="mastnote">Research notes &nbsp; / &nbsp; 2026</span>
+    <select class="jump figures" aria-label="Jump to an interactive figure"><option value="">Figures</option></select>
+    <a href="#reading">Sources</a>
+    <button type="button" id="print">Print / PDF <span aria-hidden="true">↗</span></button>
+  </div>
+</header>
+<main>
+  <div class="cover">
+    <div class="wrap lead">
+      <div class="intro">
+        <div class="eyebrow">Derivatives &nbsp; / &nbsp; Equity index futures</div>
+        <h1>Perpetual Futures<span class="sr">:</span> <em>Duration and Exponential Replication</em></h1>
+        <div class="print-byline">Ziqi Zhou &nbsp; · &nbsp; Research notes &nbsp; · &nbsp; 2026</div>
+        <p>How can a contract that never expires have a 60-day duration?</p>
+        <p class="answer">Spread a position across dated futures with exponential weights. The average time to expiry then tells you how long funding takes to cover a fixed basis.</p>
+        <a href="#duration" class="start">Read the notes <span aria-hidden="true">↓</span></a>
+      </div>
+      <div id="lab-decay" class="lab hero"></div>
+      <div class="print-credit">© 2026 Ziqi Zhou &nbsp; · &nbsp; Text and figures under CC BY 4.0 &nbsp; · &nbsp; Software under MIT</div>
+    </div>
+  </div>
+  <noscript><style>.lab,.tools,.jump,#print{display:none}</style>The full text and equations are available below. Interactive figures require JavaScript.</noscript>
+  <div class="wrap reading">
+    <aside>
+      <nav aria-label="Chapters"><div class="eyebrow">Contents</div>@@nav@@</nav>
+      <div class="tools">
+        <select class="jump chapters" aria-label="Jump to a chapter or figure">
+          <optgroup label="Chapters">@@chapterOptions@@</optgroup>
+        </select>
+        <button id="proofs" type="button">Show all proofs</button>
+      </div>
+      <a href="#top" class="up">↑ &nbsp; Back to the curve</a>
+    </aside>
+    <article>@@article@@</article>
+  </div>
+</main>
+<footer>
+  <div class="wrap credit">
+    <div><strong>© 2026 Ziqi Zhou</strong> &nbsp; · &nbsp; Research notes</div>
+    <div>Original text and figures &nbsp; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> &nbsp; · &nbsp; Code &nbsp; <a href="#notices">MIT</a></div>
+    <details id="notices"><summary>Software licenses</summary><pre>@@mit@@</pre><h3>KaTeX</h3><pre>@@katex@@</pre></details>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+<div class="progress" aria-hidden="true"></div>
+<script>@@js@@</script>
+</body>
+</html>
